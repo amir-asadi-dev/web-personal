@@ -1,0 +1,12 @@
+[17-Nov-2026 12:09:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/vendor/laravel/framework/config-stubs/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/framework/config-stubs/app.php on line 16
+[20-Nov-2026 04:30:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/vendor/laravel/framework/config-stubs/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/framework/config-stubs/app.php on line 16
+[20-Nov-2026 04:31:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/vendor/laravel/framework/config-stubs/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/framework/config-stubs/app.php on line 16

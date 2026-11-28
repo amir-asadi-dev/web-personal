@@ -1,0 +1,24 @@
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[20-Nov-2026 04:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[20-Nov-2026 04:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24
+[20-Nov-2026 04:32:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\EventDispatcher\Debug\TraceableEventDispatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/TraceableEventDispatcher.php on line 24
+[20-Nov-2026 04:32:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpFoundation\RequestStack" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Debug/VirtualRequestStack.php on line 24

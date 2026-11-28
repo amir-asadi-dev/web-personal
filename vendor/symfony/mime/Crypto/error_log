@@ -1,0 +1,24 @@
+[17-Nov-2026 12:10:33 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Crypto\SMime" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeSigner.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeSigner.php on line 20
+[17-Nov-2026 12:10:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Crypto\SMime" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeEncrypter.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeEncrypter.php on line 20
+[20-Nov-2026 04:31:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Crypto\SMime" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeEncrypter.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeEncrypter.php on line 20
+[20-Nov-2026 04:31:05 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Crypto\SMime" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeSigner.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeSigner.php on line 20
+[20-Nov-2026 04:33:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Crypto\SMime" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeEncrypter.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeEncrypter.php on line 20
+[20-Nov-2026 04:33:25 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Crypto\SMime" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeSigner.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Crypto/SMimeSigner.php on line 20

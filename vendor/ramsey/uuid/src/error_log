@@ -1,0 +1,39 @@
+[17-Nov-2026 12:10:14 UTC] PHP Fatal error:  Uncaught Error: Class "Ramsey\Uuid\Uuid" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/DegradedUuid.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/DegradedUuid.php on line 23
+[17-Nov-2026 12:10:14 UTC] PHP Fatal error:  Trait "Ramsey\Uuid\DeprecatedUuidMethodsTrait" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/Uuid.php on line 47
+[17-Nov-2026 12:10:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\UuidFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidFactory.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidFactory.php on line 47
+[17-Nov-2026 12:10:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\DeprecatedUuidInterface" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidInterface.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidInterface.php on line 29
+[20-Nov-2026 04:30:42 UTC] PHP Fatal error:  Uncaught Error: Class "Ramsey\Uuid\Uuid" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/DegradedUuid.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/DegradedUuid.php on line 23
+[20-Nov-2026 04:30:43 UTC] PHP Fatal error:  Trait "Ramsey\Uuid\DeprecatedUuidMethodsTrait" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/Uuid.php on line 47
+[20-Nov-2026 04:30:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\UuidFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidFactory.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidFactory.php on line 47
+[20-Nov-2026 04:30:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\DeprecatedUuidInterface" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidInterface.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidInterface.php on line 29
+[20-Nov-2026 04:32:01 UTC] PHP Fatal error:  Uncaught Error: Class "Ramsey\Uuid\Uuid" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/DegradedUuid.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/DegradedUuid.php on line 23
+[20-Nov-2026 04:32:02 UTC] PHP Fatal error:  Trait "Ramsey\Uuid\DeprecatedUuidMethodsTrait" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/Uuid.php on line 47
+[20-Nov-2026 04:32:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\UuidFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidFactory.php:47
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidFactory.php on line 47
+[20-Nov-2026 04:32:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Ramsey\Uuid\DeprecatedUuidInterface" not found in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidInterface.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/ramsey/uuid/src/UuidInterface.php on line 29

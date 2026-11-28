@@ -1,0 +1,36 @@
+[17-Nov-2026 12:10:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\MessageInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/RequestInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/RequestInterface.php on line 24
+[17-Nov-2026 12:10:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\RequestInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ServerRequestInterface.php:43
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ServerRequestInterface.php on line 43
+[17-Nov-2026 12:10:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\MessageInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ResponseInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ResponseInterface.php on line 20
+[20-Nov-2026 04:30:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\MessageInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/RequestInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/RequestInterface.php on line 24
+[20-Nov-2026 04:30:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\RequestInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ServerRequestInterface.php:43
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ServerRequestInterface.php on line 43
+[20-Nov-2026 04:30:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\MessageInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ResponseInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ResponseInterface.php on line 20
+[20-Nov-2026 04:31:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\MessageInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ResponseInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ResponseInterface.php on line 20
+[20-Nov-2026 04:31:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\RequestInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ServerRequestInterface.php:43
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/ServerRequestInterface.php on line 43
+[20-Nov-2026 04:31:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\MessageInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/RequestInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/http-message/src/RequestInterface.php on line 24

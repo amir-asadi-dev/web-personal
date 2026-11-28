@@ -1,0 +1,12 @@
+[17-Nov-2026 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 34
+[20-Nov-2026 04:31:11 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 34
+[20-Nov-2026 04:34:02 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation-contracts/Test/TranslatorTest.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation-contracts/Test/TranslatorTest.php on line 34

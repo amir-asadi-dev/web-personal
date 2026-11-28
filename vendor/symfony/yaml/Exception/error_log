@@ -1,0 +1,36 @@
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Yaml\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/RuntimeException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/RuntimeException.php on line 19
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Yaml\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/DumpException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/DumpException.php on line 19
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Yaml\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/ParseException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/ParseException.php on line 19
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Yaml\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/DumpException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/DumpException.php on line 19
+[20-Nov-2026 04:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Yaml\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/ParseException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/ParseException.php on line 19
+[20-Nov-2026 04:31:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Yaml\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/RuntimeException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/RuntimeException.php on line 19
+[20-Nov-2026 04:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Yaml\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/DumpException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/DumpException.php on line 19
+[20-Nov-2026 04:34:11 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Yaml\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/ParseException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/ParseException.php on line 19
+[20-Nov-2026 04:34:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Yaml\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/RuntimeException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Exception/RuntimeException.php on line 19

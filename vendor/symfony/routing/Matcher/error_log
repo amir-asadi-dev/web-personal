@@ -1,0 +1,72 @@
+[17-Nov-2026 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/RedirectableUrlMatcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/RedirectableUrlMatcher.php on line 20
+[17-Nov-2026 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/CompiledUrlMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/CompiledUrlMatcher.php on line 22
+[17-Nov-2026 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ExpressionLanguage\ExpressionFunctionProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/ExpressionLanguageProvider.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/ExpressionLanguageProvider.php on line 23
+[17-Nov-2026 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/TraceableUrlMatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/TraceableUrlMatcher.php on line 24
+[17-Nov-2026 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Matcher\UrlMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcher.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcher.php on line 29
+[17-Nov-2026 12:10:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\RequestContextAwareInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcherInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcherInterface.php on line 24
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/CompiledUrlMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/CompiledUrlMatcher.php on line 22
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/RedirectableUrlMatcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/RedirectableUrlMatcher.php on line 20
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ExpressionLanguage\ExpressionFunctionProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/ExpressionLanguageProvider.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/ExpressionLanguageProvider.php on line 23
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/TraceableUrlMatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/TraceableUrlMatcher.php on line 24
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Matcher\UrlMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcher.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcher.php on line 29
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\RequestContextAwareInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcherInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcherInterface.php on line 24
+[20-Nov-2026 04:33:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/CompiledUrlMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/CompiledUrlMatcher.php on line 22
+[20-Nov-2026 04:33:42 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/RedirectableUrlMatcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/RedirectableUrlMatcher.php on line 20
+[20-Nov-2026 04:33:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\ExpressionLanguage\ExpressionFunctionProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/ExpressionLanguageProvider.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/ExpressionLanguageProvider.php on line 23
+[20-Nov-2026 04:33:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\RequestContextAwareInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcherInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcherInterface.php on line 24
+[20-Nov-2026 04:33:43 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Routing\Matcher\UrlMatcher" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/TraceableUrlMatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/TraceableUrlMatcher.php on line 24
+[20-Nov-2026 04:33:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Routing\Matcher\UrlMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcher.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/Matcher/UrlMatcher.php on line 29

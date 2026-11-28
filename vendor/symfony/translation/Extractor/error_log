@@ -1,0 +1,24 @@
+[17-Nov-2026 12:10:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Extractor\ExtractorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/ChainExtractor.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/ChainExtractor.php on line 21
+[17-Nov-2026 12:10:38 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Extractor\AbstractFileExtractor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/PhpAstExtractor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/PhpAstExtractor.php on line 27
+[20-Nov-2026 04:31:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Extractor\ExtractorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/ChainExtractor.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/ChainExtractor.php on line 21
+[20-Nov-2026 04:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Extractor\AbstractFileExtractor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/PhpAstExtractor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/PhpAstExtractor.php on line 27
+[20-Nov-2026 04:33:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Extractor\ExtractorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/ChainExtractor.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/ChainExtractor.php on line 21
+[20-Nov-2026 04:33:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Extractor\AbstractFileExtractor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/PhpAstExtractor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Extractor/PhpAstExtractor.php on line 27

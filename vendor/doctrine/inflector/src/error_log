@@ -1,0 +1,48 @@
+[17-Nov-2026 12:09:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\LanguageInflectorFactory" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/GenericLanguageInflectorFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/GenericLanguageInflectorFactory.php on line 11
+[17-Nov-2026 12:09:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/CachedWordInflector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/CachedWordInflector.php on line 7
+[17-Nov-2026 12:09:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/NoopWordInflector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/NoopWordInflector.php on line 7
+[17-Nov-2026 12:09:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/RulesetInflector.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/RulesetInflector.php on line 20
+[20-Nov-2026 04:30:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/CachedWordInflector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/CachedWordInflector.php on line 7
+[20-Nov-2026 04:30:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\LanguageInflectorFactory" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/GenericLanguageInflectorFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/GenericLanguageInflectorFactory.php on line 11
+[20-Nov-2026 04:30:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/RulesetInflector.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/RulesetInflector.php on line 20
+[20-Nov-2026 04:30:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/NoopWordInflector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/NoopWordInflector.php on line 7
+[20-Nov-2026 04:30:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/CachedWordInflector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/CachedWordInflector.php on line 7
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\LanguageInflectorFactory" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/GenericLanguageInflectorFactory.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/GenericLanguageInflectorFactory.php on line 11
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/NoopWordInflector.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/NoopWordInflector.php on line 7
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Doctrine\Inflector\WordInflector" not found in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/RulesetInflector.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/doctrine/inflector/src/RulesetInflector.php on line 20

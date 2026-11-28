@@ -1,0 +1,24 @@
+[17-Nov-2026 12:09:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Process\Process" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpProcess.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpProcess.php on line 26
+[17-Nov-2026 12:09:35 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Process\Process" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpSubprocess.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpSubprocess.php on line 44
+[20-Nov-2026 04:29:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Process\Process" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpProcess.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpProcess.php on line 26
+[20-Nov-2026 04:30:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Process\Process" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpSubprocess.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpSubprocess.php on line 44
+[20-Nov-2026 04:30:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Process\Process" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpProcess.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpProcess.php on line 26
+[20-Nov-2026 04:30:34 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Process\Process" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpSubprocess.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/process/PhpSubprocess.php on line 44

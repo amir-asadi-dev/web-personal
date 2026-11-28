@@ -1,0 +1,12 @@
+[17-Nov-2026 12:10:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[20-Nov-2026 04:31:05 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23
+[20-Nov-2026 04:33:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DependencyInjection/AddMimeTypeGuesserPass.php on line 23

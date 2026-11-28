@@ -1,0 +1,12 @@
+[17-Nov-2026 12:10:22 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/error-handler/Command/ErrorDumpCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/error-handler/Command/ErrorDumpCommand.php on line 36
+[20-Nov-2026 04:30:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/error-handler/Command/ErrorDumpCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/error-handler/Command/ErrorDumpCommand.php on line 36
+[20-Nov-2026 04:32:36 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/error-handler/Command/ErrorDumpCommand.php:36
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/error-handler/Command/ErrorDumpCommand.php on line 36

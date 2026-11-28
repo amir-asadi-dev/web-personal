@@ -1,0 +1,183 @@
+[17-Nov-2026 12:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Clear.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Clear.php on line 5
+[17-Nov-2026 12:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/ConfirmPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/ConfirmPrompt.php on line 7
+[17-Nov-2026 12:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSearchPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSearchPrompt.php on line 8
+[17-Nov-2026 12:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSelectPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSelectPrompt.php on line 8
+[17-Nov-2026 12:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Note.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Note.php on line 5
+[17-Nov-2026 12:09:54 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PasswordPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PasswordPrompt.php on line 7
+[17-Nov-2026 12:09:54 UTC] PHP Fatal error:  Trait "Laravel\Prompts\Concerns\Colors" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Prompt.php on line 13
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Progress.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Progress.php on line 13
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SelectPrompt.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SelectPrompt.php on line 9
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PausePrompt.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PausePrompt.php on line 5
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Spinner.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Spinner.php on line 8
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SuggestPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SuggestPrompt.php on line 8
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Table.php on line 7
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextPrompt.php on line 7
+[17-Nov-2026 12:09:55 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextareaPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextareaPrompt.php on line 8
+[17-Nov-2026 12:09:56 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SearchPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SearchPrompt.php on line 8
+[20-Nov-2026 04:30:17 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Clear.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Clear.php on line 5
+[20-Nov-2026 04:30:17 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/ConfirmPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/ConfirmPrompt.php on line 7
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSearchPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSearchPrompt.php on line 8
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSelectPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSelectPrompt.php on line 8
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Note.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Note.php on line 5
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PasswordPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PasswordPrompt.php on line 7
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PausePrompt.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PausePrompt.php on line 5
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Progress.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Progress.php on line 13
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Trait "Laravel\Prompts\Concerns\Colors" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Prompt.php on line 13
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SearchPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SearchPrompt.php on line 8
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SelectPrompt.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SelectPrompt.php on line 9
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Spinner.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Spinner.php on line 8
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SuggestPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SuggestPrompt.php on line 8
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Table.php on line 7
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextareaPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextareaPrompt.php on line 8
+[20-Nov-2026 04:30:18 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextPrompt.php on line 7
+[20-Nov-2026 04:31:05 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Clear.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Clear.php on line 5
+[20-Nov-2026 04:31:05 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/ConfirmPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/ConfirmPrompt.php on line 7
+[20-Nov-2026 04:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSearchPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSearchPrompt.php on line 8
+[20-Nov-2026 04:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSelectPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/MultiSelectPrompt.php on line 8
+[20-Nov-2026 04:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Note.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Note.php on line 5
+[20-Nov-2026 04:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Progress.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Progress.php on line 13
+[20-Nov-2026 04:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PasswordPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PasswordPrompt.php on line 7
+[20-Nov-2026 04:31:06 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PausePrompt.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/PausePrompt.php on line 5
+[20-Nov-2026 04:31:07 UTC] PHP Fatal error:  Trait "Laravel\Prompts\Concerns\Colors" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Prompt.php on line 13
+[20-Nov-2026 04:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SelectPrompt.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SelectPrompt.php on line 9
+[20-Nov-2026 04:31:07 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SearchPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SearchPrompt.php on line 8
+[20-Nov-2026 04:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Spinner.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Spinner.php on line 8
+[20-Nov-2026 04:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SuggestPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/SuggestPrompt.php on line 8
+[20-Nov-2026 04:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/Table.php on line 7
+[20-Nov-2026 04:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextPrompt.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextPrompt.php on line 7
+[20-Nov-2026 04:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "Laravel\Prompts\Prompt" not found in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextareaPrompt.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/laravel/prompts/src/TextareaPrompt.php on line 8

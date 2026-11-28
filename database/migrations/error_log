@@ -1,0 +1,84 @@
+[17-Nov-2026 12:08:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php on line 7
+[17-Nov-2026 12:08:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[17-Nov-2026 12:08:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[20-Nov-2026 04:28:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php on line 7
+[20-Nov-2026 04:28:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[20-Nov-2026 04:28:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[20-Nov-2026 04:28:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php on line 7
+[20-Nov-2026 04:28:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[20-Nov-2026 04:28:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php on line 7
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php on line 7
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[26-Nov-2026 21:25:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php on line 7
+[26-Nov-2026 21:25:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000000_create_users_table.php on line 7
+[26-Nov-2026 21:25:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php on line 7
+[26-Nov-2026 21:25:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000002_create_jobs_table.php on line 7
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Migrations\Migration" not found in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/database/migrations/0001_01_01_000001_create_cache_table.php on line 7

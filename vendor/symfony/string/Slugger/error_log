@@ -1,0 +1,12 @@
+[17-Nov-2026 12:10:36 UTC] PHP Fatal error:  Uncaught LogicException: You cannot use the "Symfony\Component\String\Slugger\AsciiSlugger" as the "symfony/translation-contracts" package is not installed. Try running "composer require symfony/translation-contracts". in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Slugger/AsciiSlugger.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Slugger/AsciiSlugger.php on line 20
+[20-Nov-2026 04:31:11 UTC] PHP Fatal error:  Uncaught LogicException: You cannot use the "Symfony\Component\String\Slugger\AsciiSlugger" as the "symfony/translation-contracts" package is not installed. Try running "composer require symfony/translation-contracts". in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Slugger/AsciiSlugger.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Slugger/AsciiSlugger.php on line 20
+[20-Nov-2026 04:33:44 UTC] PHP Fatal error:  Uncaught LogicException: You cannot use the "Symfony\Component\String\Slugger\AsciiSlugger" as the "symfony/translation-contracts" package is not installed. Try running "composer require symfony/translation-contracts". in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Slugger/AsciiSlugger.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Slugger/AsciiSlugger.php on line 20

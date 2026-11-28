@@ -1,0 +1,360 @@
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[20-Nov-2026 04:28:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[20-Nov-2026 04:28:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[20-Nov-2026 04:28:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[20-Nov-2026 04:28:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[20-Nov-2026 04:28:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[20-Nov-2026 04:28:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[20-Nov-2026 04:28:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[20-Nov-2026 04:28:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[20-Nov-2026 04:28:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[20-Nov-2026 04:28:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[20-Nov-2026 04:28:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[20-Nov-2026 04:28:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[26-Nov-2026 21:25:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[26-Nov-2026 21:25:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[26-Nov-2026 21:25:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[26-Nov-2026 21:25:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[26-Nov-2026 21:25:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[26-Nov-2026 21:25:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[26-Nov-2026 21:25:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[26-Nov-2026 21:25:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[26-Nov-2026 21:25:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[26-Nov-2026 21:25:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[26-Nov-2026 21:25:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[26-Nov-2026 21:25:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[26-Nov-2026 21:25:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[26-Nov-2026 21:25:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/auth.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/auth.php on line 17
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/cache.php on line 18
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/database.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/database.php on line 19
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/logging.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/logging.php on line 21
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/mail.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/mail.php on line 17
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/app.php on line 16
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/filesystems.php on line 16
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/services.php on line 18
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/queue.php on line 16
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/asadidev/public_html/webpersonal/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/config/session.php on line 21

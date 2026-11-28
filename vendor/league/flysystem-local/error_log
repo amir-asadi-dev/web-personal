@@ -1,0 +1,40 @@
+[17-Nov-2026 12:08:47 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php on line 10
+[17-Nov-2026 12:08:47 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Flysystem\FilesystemAdapter" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php on line 50
+[20-Nov-2026 04:29:03 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php on line 10
+[20-Nov-2026 04:29:03 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Flysystem\FilesystemAdapter" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php on line 50
+[20-Nov-2026 04:29:21 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Flysystem\FilesystemAdapter" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php on line 50
+[20-Nov-2026 04:29:21 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php on line 10
+[26-Nov-2026 21:30:25 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php on line 10
+[26-Nov-2026 21:30:25 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Flysystem\FilesystemAdapter" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php on line 50
+[26-Nov-2026 21:30:26 UTC] PHP Fatal error:  Uncaught Error: Interface "League\MimeTypeDetection\MimeTypeDetector" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/FallbackMimeTypeDetector.php on line 10
+[26-Nov-2026 21:30:26 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Flysystem\FilesystemAdapter" not found in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php:50
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/flysystem-local/LocalFilesystemAdapter.php on line 50

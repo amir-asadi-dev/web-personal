@@ -1,0 +1,12 @@
+[17-Nov-2026 12:09:52 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/UriTemplate/TemplateCanNotBeExpanded.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/UriTemplate/TemplateCanNotBeExpanded.php on line 19
+[20-Nov-2026 04:30:28 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/UriTemplate/TemplateCanNotBeExpanded.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/UriTemplate/TemplateCanNotBeExpanded.php on line 19
+[20-Nov-2026 04:31:26 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/UriTemplate/TemplateCanNotBeExpanded.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/UriTemplate/TemplateCanNotBeExpanded.php on line 19

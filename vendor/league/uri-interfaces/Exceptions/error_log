@@ -1,0 +1,48 @@
+[17-Nov-2026 12:09:52 UTC] PHP Fatal error:  Uncaught Error: Class "League\Uri\Exceptions\SyntaxError" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/ConversionFailed.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/ConversionFailed.php on line 20
+[17-Nov-2026 12:09:52 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/MissingFeature.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/MissingFeature.php on line 19
+[17-Nov-2026 12:09:52 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/SyntaxError.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/SyntaxError.php on line 19
+[17-Nov-2026 12:09:52 UTC] PHP Fatal error:  Uncaught Error: Class "League\Uri\Exceptions\SyntaxError" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/OffsetOutOfBounds.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/OffsetOutOfBounds.php on line 16
+[20-Nov-2026 04:30:28 UTC] PHP Fatal error:  Uncaught Error: Class "League\Uri\Exceptions\SyntaxError" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/ConversionFailed.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/ConversionFailed.php on line 20
+[20-Nov-2026 04:30:28 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/MissingFeature.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/MissingFeature.php on line 19
+[20-Nov-2026 04:30:28 UTC] PHP Fatal error:  Uncaught Error: Class "League\Uri\Exceptions\SyntaxError" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/OffsetOutOfBounds.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/OffsetOutOfBounds.php on line 16
+[20-Nov-2026 04:30:28 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/SyntaxError.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/SyntaxError.php on line 19
+[20-Nov-2026 04:31:31 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/MissingFeature.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/MissingFeature.php on line 19
+[20-Nov-2026 04:31:31 UTC] PHP Fatal error:  Uncaught Error: Class "League\Uri\Exceptions\SyntaxError" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/OffsetOutOfBounds.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/OffsetOutOfBounds.php on line 16
+[20-Nov-2026 04:31:31 UTC] PHP Fatal error:  Uncaught Error: Class "League\Uri\Exceptions\SyntaxError" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/ConversionFailed.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/ConversionFailed.php on line 20
+[20-Nov-2026 04:31:32 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriException" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/SyntaxError.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri-interfaces/Exceptions/SyntaxError.php on line 19

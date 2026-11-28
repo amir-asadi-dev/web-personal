@@ -1,0 +1,36 @@
+[17-Nov-2026 12:10:39 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/AbstractProviderFactoryTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/AbstractProviderFactoryTestCase.php on line 20
+[17-Nov-2026 12:10:40 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Test\AbstractProviderFactoryTestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderFactoryTestCase.php on line 29
+[17-Nov-2026 12:10:40 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderTestCase.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderTestCase.php on line 30
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/AbstractProviderFactoryTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/AbstractProviderFactoryTestCase.php on line 20
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Test\AbstractProviderFactoryTestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderFactoryTestCase.php on line 29
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderTestCase.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderTestCase.php on line 30
+[20-Nov-2026 04:34:00 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/AbstractProviderFactoryTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/AbstractProviderFactoryTestCase.php on line 20
+[20-Nov-2026 04:34:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Test\AbstractProviderFactoryTestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderFactoryTestCase.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderFactoryTestCase.php on line 29
+[20-Nov-2026 04:34:01 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderTestCase.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Test/ProviderTestCase.php on line 30

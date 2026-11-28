@@ -1,0 +1,36 @@
+[17-Nov-2026 12:09:45 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigDecimal.php on line 17
+[17-Nov-2026 12:09:45 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigRational.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigRational.php on line 18
+[17-Nov-2026 12:09:45 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigInteger.php on line 22
+[20-Nov-2026 04:30:11 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigDecimal.php on line 17
+[20-Nov-2026 04:30:12 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigInteger.php on line 22
+[20-Nov-2026 04:30:12 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigRational.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigRational.php on line 18
+[20-Nov-2026 04:30:53 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigDecimal.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigDecimal.php on line 17
+[20-Nov-2026 04:30:53 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigInteger.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigInteger.php on line 22
+[20-Nov-2026 04:30:54 UTC] PHP Fatal error:  Uncaught Error: Class "Brick\Math\BigNumber" not found in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigRational.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/brick/math/src/BigRational.php on line 18

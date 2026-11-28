@@ -1,0 +1,15 @@
+[17-Nov-2026 12:10:36 UTC] PHP Warning:  Class "Symfony\Contracts\Service\Test\ServiceLocatorTestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTest.php on line 14
+[17-Nov-2026 12:10:36 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20
+[20-Nov-2026 04:31:10 UTC] PHP Warning:  Class "Symfony\Contracts\Service\Test\ServiceLocatorTestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTest.php on line 14
+[20-Nov-2026 04:33:44 UTC] PHP Warning:  Class "Symfony\Contracts\Service\Test\ServiceLocatorTestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTest.php on line 14
+[20-Nov-2026 04:33:44 UTC] PHP Fatal error:  Uncaught Error: Class "PHPUnit\Framework\TestCase" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/Test/ServiceLocatorTestCase.php on line 20

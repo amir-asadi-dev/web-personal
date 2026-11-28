@@ -1,0 +1,12 @@
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Command/LintCommand.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Command/LintCommand.php on line 37
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Command/LintCommand.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Command/LintCommand.php on line 37
+[20-Nov-2026 04:34:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Command\Command" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Command/LintCommand.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/yaml/Command/LintCommand.php on line 37

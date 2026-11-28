@@ -1,0 +1,15 @@
+[17-Nov-2026 12:10:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/AddExpressionLanguageProvidersPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/AddExpressionLanguageProvidersPass.php on line 23
+[17-Nov-2026 12:10:40 UTC] PHP Fatal error:  Trait "Symfony\Component\DependencyInjection\Compiler\PriorityTaggedServiceTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/RoutingResolverPass.php on line 24
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/AddExpressionLanguageProvidersPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/AddExpressionLanguageProvidersPass.php on line 23
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Trait "Symfony\Component\DependencyInjection\Compiler\PriorityTaggedServiceTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/RoutingResolverPass.php on line 24
+[20-Nov-2026 04:33:35 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/AddExpressionLanguageProvidersPass.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/AddExpressionLanguageProvidersPass.php on line 23
+[20-Nov-2026 04:33:36 UTC] PHP Fatal error:  Trait "Symfony\Component\DependencyInjection\Compiler\PriorityTaggedServiceTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/routing/DependencyInjection/RoutingResolverPass.php on line 24

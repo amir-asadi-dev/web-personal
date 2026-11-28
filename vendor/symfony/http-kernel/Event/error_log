@@ -1,0 +1,108 @@
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerArgumentsEvent.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerArgumentsEvent.php on line 29
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerEvent.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerEvent.php on line 28
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\RequestEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ExceptionEvent.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ExceptionEvent.php on line 30
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/FinishRequestEvent.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/FinishRequestEvent.php on line 19
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/KernelEvent.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/KernelEvent.php on line 23
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/RequestEvent.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/RequestEvent.php on line 25
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ResponseEvent.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ResponseEvent.php on line 27
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/TerminateEvent.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/TerminateEvent.php on line 26
+[17-Nov-2026 12:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\RequestEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ViewEvent.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ViewEvent.php on line 26
+[20-Nov-2026 04:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerArgumentsEvent.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerArgumentsEvent.php on line 29
+[20-Nov-2026 04:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerEvent.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerEvent.php on line 28
+[20-Nov-2026 04:30:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\RequestEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ExceptionEvent.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ExceptionEvent.php on line 30
+[20-Nov-2026 04:30:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/FinishRequestEvent.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/FinishRequestEvent.php on line 19
+[20-Nov-2026 04:30:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/KernelEvent.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/KernelEvent.php on line 23
+[20-Nov-2026 04:30:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/RequestEvent.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/RequestEvent.php on line 25
+[20-Nov-2026 04:30:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ResponseEvent.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ResponseEvent.php on line 27
+[20-Nov-2026 04:30:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/TerminateEvent.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/TerminateEvent.php on line 26
+[20-Nov-2026 04:30:59 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\RequestEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ViewEvent.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ViewEvent.php on line 26
+[20-Nov-2026 04:33:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerArgumentsEvent.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerArgumentsEvent.php on line 29
+[20-Nov-2026 04:33:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerEvent.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ControllerEvent.php on line 28
+[20-Nov-2026 04:33:00 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\RequestEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ExceptionEvent.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ExceptionEvent.php on line 30
+[20-Nov-2026 04:33:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/FinishRequestEvent.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/FinishRequestEvent.php on line 19
+[20-Nov-2026 04:33:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Contracts\EventDispatcher\Event" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/KernelEvent.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/KernelEvent.php on line 23
+[20-Nov-2026 04:33:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/RequestEvent.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/RequestEvent.php on line 25
+[20-Nov-2026 04:33:01 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ResponseEvent.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ResponseEvent.php on line 27
+[20-Nov-2026 04:33:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\KernelEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/TerminateEvent.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/TerminateEvent.php on line 26
+[20-Nov-2026 04:33:02 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\Event\RequestEvent" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ViewEvent.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/Event/ViewEvent.php on line 26

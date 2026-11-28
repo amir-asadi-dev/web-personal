@@ -1,0 +1,36 @@
+[17-Nov-2026 12:08:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[20-Nov-2026 04:28:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[20-Nov-2026 04:28:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[26-Nov-2026 21:25:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[26-Nov-2026 21:25:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[26-Nov-2026 21:25:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[26-Nov-2026 21:25:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[26-Nov-2026 21:25:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7
+[26-Nov-2026 21:25:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Testing\TestCase" not found in /home/asadidev/public_html/webpersonal/tests/TestCase.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/tests/TestCase.php on line 7

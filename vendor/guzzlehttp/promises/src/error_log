@@ -1,0 +1,96 @@
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Promise\RejectionException" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/AggregateException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/AggregateException.php on line 10
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Promise\RejectionException" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/CancellationException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/CancellationException.php on line 10
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Coroutine.php:46
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Coroutine.php on line 46
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromisorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/EachPromise.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/EachPromise.php on line 13
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Promise.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Promise.php on line 14
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/FulfilledPromise.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/FulfilledPromise.php on line 15
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\TaskQueueInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/TaskQueue.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/TaskQueue.php on line 18
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/RejectedPromise.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/RejectedPromise.php on line 15
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Promise\RejectionException" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/AggregateException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/AggregateException.php on line 10
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Promise\RejectionException" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/CancellationException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/CancellationException.php on line 10
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Coroutine.php:46
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Coroutine.php on line 46
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/FulfilledPromise.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/FulfilledPromise.php on line 15
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromisorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/EachPromise.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/EachPromise.php on line 13
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Promise.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Promise.php on line 14
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/RejectedPromise.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/RejectedPromise.php on line 15
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\TaskQueueInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/TaskQueue.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/TaskQueue.php on line 18
+[20-Nov-2026 04:31:35 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Promise\RejectionException" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/AggregateException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/AggregateException.php on line 10
+[20-Nov-2026 04:31:35 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Promise\RejectionException" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/CancellationException.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/CancellationException.php on line 10
+[20-Nov-2026 04:31:35 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Coroutine.php:46
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Coroutine.php on line 46
+[20-Nov-2026 04:31:36 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromisorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/EachPromise.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/EachPromise.php on line 13
+[20-Nov-2026 04:31:36 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/RejectedPromise.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/RejectedPromise.php on line 15
+[20-Nov-2026 04:31:36 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/FulfilledPromise.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/FulfilledPromise.php on line 15
+[20-Nov-2026 04:31:37 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromiseInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Promise.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/Promise.php on line 14
+[20-Nov-2026 04:31:37 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\TaskQueueInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/TaskQueue.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/promises/src/TaskQueue.php on line 18

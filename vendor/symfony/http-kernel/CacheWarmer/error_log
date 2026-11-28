@@ -1,0 +1,36 @@
+[17-Nov-2026 12:10:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\WarmableInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerInterface.php on line 19
+[17-Nov-2026 12:10:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\CacheWarmerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmer.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmer.php on line 19
+[17-Nov-2026 12:10:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\CacheWarmerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerAggregate.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerAggregate.php on line 23
+[20-Nov-2026 04:30:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\CacheWarmerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmer.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmer.php on line 19
+[20-Nov-2026 04:30:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\CacheWarmerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerAggregate.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerAggregate.php on line 23
+[20-Nov-2026 04:30:56 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\WarmableInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerInterface.php on line 19
+[20-Nov-2026 04:32:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\WarmableInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerInterface.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerInterface.php on line 19
+[20-Nov-2026 04:32:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\CacheWarmerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmer.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmer.php on line 19
+[20-Nov-2026 04:32:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\CacheWarmer\CacheWarmerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerAggregate.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/CacheWarmer/CacheWarmerAggregate.php on line 23

@@ -1,0 +1,39 @@
+[17-Nov-2026 12:09:46 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\BodySummarizerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/BodySummarizer.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/BodySummarizer.php on line 7
+[17-Nov-2026 12:09:46 UTC] PHP Fatal error:  Trait "GuzzleHttp\ClientTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Client.php on line 17
+[17-Nov-2026 12:09:46 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\MessageFormatterInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/MessageFormatter.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/MessageFormatter.php on line 38
+[17-Nov-2026 12:09:46 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromisorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Pool.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Pool.php on line 24
+[20-Nov-2026 04:30:13 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\BodySummarizerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/BodySummarizer.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/BodySummarizer.php on line 7
+[20-Nov-2026 04:30:13 UTC] PHP Fatal error:  Trait "GuzzleHttp\ClientTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Client.php on line 17
+[20-Nov-2026 04:30:13 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\MessageFormatterInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/MessageFormatter.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/MessageFormatter.php on line 38
+[20-Nov-2026 04:30:13 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromisorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Pool.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Pool.php on line 24
+[20-Nov-2026 04:31:33 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\BodySummarizerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/BodySummarizer.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/BodySummarizer.php on line 7
+[20-Nov-2026 04:31:34 UTC] PHP Fatal error:  Trait "GuzzleHttp\ClientTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Client.php on line 17
+[20-Nov-2026 04:31:34 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\MessageFormatterInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/MessageFormatter.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/MessageFormatter.php on line 38
+[20-Nov-2026 04:31:35 UTC] PHP Fatal error:  Uncaught Error: Interface "GuzzleHttp\Promise\PromisorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Pool.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/guzzle/src/Pool.php on line 24

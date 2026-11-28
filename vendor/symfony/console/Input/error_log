@@ -1,0 +1,60 @@
+[17-Nov-2026 12:10:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\Input" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArgvInput.php:41
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArgvInput.php on line 41
+[17-Nov-2026 12:10:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\Input" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArrayInput.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArrayInput.php on line 26
+[17-Nov-2026 12:10:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Input\InputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/Input.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/Input.php on line 28
+[17-Nov-2026 12:10:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Input\InputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StreamableInputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StreamableInputInterface.php on line 20
+[17-Nov-2026 12:10:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\ArgvInput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StringInput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StringInput.php on line 25
+[20-Nov-2026 04:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\Input" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArgvInput.php:41
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArgvInput.php on line 41
+[20-Nov-2026 04:30:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Input\InputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/Input.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/Input.php on line 28
+[20-Nov-2026 04:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\Input" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArrayInput.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArrayInput.php on line 26
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Input\InputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StreamableInputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StreamableInputInterface.php on line 20
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\ArgvInput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StringInput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StringInput.php on line 25
+[20-Nov-2026 04:32:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\Input" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArgvInput.php:41
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArgvInput.php on line 41
+[20-Nov-2026 04:32:24 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\Input" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArrayInput.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/ArrayInput.php on line 26
+[20-Nov-2026 04:32:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Input\InputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/Input.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/Input.php on line 28
+[20-Nov-2026 04:32:25 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Input\ArgvInput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StringInput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StringInput.php on line 25
+[20-Nov-2026 04:32:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Input\InputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StreamableInputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Input/StreamableInputInterface.php on line 20
