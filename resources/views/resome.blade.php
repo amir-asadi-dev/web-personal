@@ -514,7 +514,7 @@
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/4 (3).png')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/17958490896806411292025015088745.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
                     </div>
 
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">محمد منتظمی</h3>
