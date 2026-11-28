@@ -1,0 +1,140 @@
+[17-Nov-2026 12:09:31 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php on line 20
+[17-Nov-2026 12:09:31 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php on line 26
+[17-Nov-2026 12:09:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[17-Nov-2026 12:09:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 23
+[17-Nov-2026 12:09:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php on line 22
+[17-Nov-2026 12:09:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php on line 37
+[17-Nov-2026 12:09:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[20-Nov-2026 04:29:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php on line 20
+[20-Nov-2026 04:29:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php on line 26
+[20-Nov-2026 04:29:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[20-Nov-2026 04:29:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 23
+[20-Nov-2026 04:29:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php on line 22
+[20-Nov-2026 04:29:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php on line 37
+[20-Nov-2026 04:29:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[20-Nov-2026 04:30:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php on line 20
+[20-Nov-2026 04:30:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php on line 26
+[20-Nov-2026 04:30:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 23
+[20-Nov-2026 04:30:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[20-Nov-2026 04:30:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[20-Nov-2026 04:30:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php on line 22
+[20-Nov-2026 04:30:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php on line 37
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php on line 20
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php on line 26
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Email" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/DraftEmail.php on line 20
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 23
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php on line 22
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileBinaryMimeTypeGuesser.php on line 22
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\Message" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Email.php on line 26
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/FileinfoMimeTypeGuesser.php on line 23
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mime\RawMessage" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/Message.php on line 22
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php on line 37
+[26-Nov-2026 21:30:50 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php on line 17
+[26-Nov-2026 21:30:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypesInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php:37
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypes.php on line 37
+[26-Nov-2026 21:30:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mime\MimeTypeGuesserInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mime/MimeTypesInterface.php on line 17

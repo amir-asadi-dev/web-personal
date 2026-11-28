@@ -1,0 +1,24 @@
+[17-Nov-2026 12:10:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php on line 26
+[17-Nov-2026 12:10:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php on line 22
+[20-Nov-2026 04:30:53 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php on line 26
+[20-Nov-2026 04:30:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php on line 22
+[20-Nov-2026 04:32:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/AddEventAliasesPass.php on line 22
+[20-Nov-2026 04:32:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\DependencyInjection\Compiler\CompilerPassInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/event-dispatcher/DependencyInjection/RegisterListenersPass.php on line 26

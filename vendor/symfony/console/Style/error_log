@@ -1,0 +1,24 @@
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[17-Nov-2026 12:10:21 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/SymfonyStyle.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/SymfonyStyle.php on line 42
+[20-Nov-2026 04:30:52 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[20-Nov-2026 04:30:52 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/SymfonyStyle.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/SymfonyStyle.php on line 42
+[20-Nov-2026 04:32:29 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/OutputStyle.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/OutputStyle.php on line 24
+[20-Nov-2026 04:32:29 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Style\OutputStyle" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/SymfonyStyle.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Style/SymfonyStyle.php on line 42

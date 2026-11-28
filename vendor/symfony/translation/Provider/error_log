@@ -1,0 +1,48 @@
+[17-Nov-2026 12:10:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/AbstractProviderFactory.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/AbstractProviderFactory.php on line 16
+[17-Nov-2026 12:10:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/FilteringProvider.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/FilteringProvider.php on line 22
+[17-Nov-2026 12:10:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProvider.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProvider.php on line 20
+[17-Nov-2026 12:10:39 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Provider\AbstractProviderFactory" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProviderFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProviderFactory.php on line 19
+[20-Nov-2026 04:31:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/AbstractProviderFactory.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/AbstractProviderFactory.php on line 16
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Provider\AbstractProviderFactory" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProviderFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProviderFactory.php on line 19
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/FilteringProvider.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/FilteringProvider.php on line 22
+[20-Nov-2026 04:31:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProvider.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProvider.php on line 20
+[20-Nov-2026 04:33:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/AbstractProviderFactory.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/AbstractProviderFactory.php on line 16
+[20-Nov-2026 04:33:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Translation\Provider\AbstractProviderFactory" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProviderFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProviderFactory.php on line 19
+[20-Nov-2026 04:33:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProvider.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/NullProvider.php on line 20
+[20-Nov-2026 04:33:59 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\Provider\ProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/FilteringProvider.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Provider/FilteringProvider.php on line 22

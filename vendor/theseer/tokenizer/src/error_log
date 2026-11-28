@@ -1,0 +1,24 @@
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Class "TheSeer\Tokenizer\Exception" not found in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/NamespaceUriException.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/NamespaceUriException.php on line 4
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Class "TheSeer\Tokenizer\Exception" not found in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/TokenCollectionException.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/TokenCollectionException.php on line 4
+[20-Nov-2026 04:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "TheSeer\Tokenizer\Exception" not found in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/NamespaceUriException.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/NamespaceUriException.php on line 4
+[20-Nov-2026 04:31:18 UTC] PHP Fatal error:  Uncaught Error: Class "TheSeer\Tokenizer\Exception" not found in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/TokenCollectionException.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/TokenCollectionException.php on line 4
+[20-Nov-2026 04:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "TheSeer\Tokenizer\Exception" not found in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/TokenCollectionException.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/TokenCollectionException.php on line 4
+[20-Nov-2026 04:34:12 UTC] PHP Fatal error:  Uncaught Error: Class "TheSeer\Tokenizer\Exception" not found in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/NamespaceUriException.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/theseer/tokenizer/src/NamespaceUriException.php on line 4

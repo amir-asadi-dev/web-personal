@@ -1,0 +1,25 @@
+[17-Nov-2026 12:08:55 UTC] PHP Warning:  require_once(/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php): Failed to open stream: No such file or directory in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[17-Nov-2026 12:08:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[20-Nov-2026 04:29:11 UTC] PHP Warning:  require_once(/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php): Failed to open stream: No such file or directory in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[20-Nov-2026 04:29:11 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[20-Nov-2026 04:29:31 UTC] PHP Warning:  require_once(/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php): Failed to open stream: No such file or directory in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[20-Nov-2026 04:29:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[26-Nov-2026 21:30:21 UTC] PHP Warning:  require_once(/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php): Failed to open stream: No such file or directory in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[26-Nov-2026 21:30:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[26-Nov-2026 21:30:22 UTC] PHP Warning:  require_once(/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php): Failed to open stream: No such file or directory in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14
+[26-Nov-2026 21:30:22 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nesbot/carbon/sponsors.php on line 14

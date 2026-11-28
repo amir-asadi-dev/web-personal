@@ -1,0 +1,36 @@
+[17-Nov-2026 12:10:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/FrenchInflector.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/FrenchInflector.php on line 19
+[17-Nov-2026 12:10:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/EnglishInflector.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/EnglishInflector.php on line 14
+[17-Nov-2026 12:10:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/SpanishInflector.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/SpanishInflector.php on line 14
+[20-Nov-2026 04:31:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/EnglishInflector.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/EnglishInflector.php on line 14
+[20-Nov-2026 04:31:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/FrenchInflector.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/FrenchInflector.php on line 19
+[20-Nov-2026 04:31:11 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/SpanishInflector.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/SpanishInflector.php on line 14
+[20-Nov-2026 04:33:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/EnglishInflector.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/EnglishInflector.php on line 14
+[20-Nov-2026 04:33:44 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/FrenchInflector.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/FrenchInflector.php on line 19
+[20-Nov-2026 04:33:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\String\Inflector\InflectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/SpanishInflector.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/string/Inflector/SpanishInflector.php on line 14

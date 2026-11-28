@@ -1,0 +1,36 @@
+[17-Nov-2026 12:09:46 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[17-Nov-2026 12:09:46 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[17-Nov-2026 12:09:46 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13
+[20-Nov-2026 04:30:13 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[20-Nov-2026 04:30:13 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[20-Nov-2026 04:30:13 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Doctrine\Common\Lexer\AbstractLexer" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailLexer.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailLexer.php on line 9
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/EmailParser.php on line 13
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Egulias\EmailValidator\Parser" not found in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/MessageIDParser.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/egulias/email-validator/src/MessageIDParser.php on line 13

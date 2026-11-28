@@ -1,0 +1,135 @@
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/AppendStream.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/AppendStream.php on line 14
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/BufferStream.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/BufferStream.php on line 17
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/DroppingStream.php on line 13
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/FnStream.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/FnStream.php on line 16
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/CachingStream.php on line 13
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/InflateStream.php on line 20
+[17-Nov-2026 12:09:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\RequestFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/HttpFactory.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/HttpFactory.php on line 26
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/LimitStream.php on line 12
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/LazyOpenStream.php on line 13
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/NoSeekStream.php on line 12
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/MultipartStream.php on line 13
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/PumpStream.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/PumpStream.php on line 19
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\MessageTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Response.php on line 13
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\MessageTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Request.php on line 15
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Stream.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Stream.php on line 12
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Psr7\Request" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/ServerRequest.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/ServerRequest.php on line 27
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UploadedFileInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/UploadedFile.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/UploadedFile.php on line 12
+[17-Nov-2026 12:09:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Uri.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Uri.php on line 17
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/BufferStream.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/BufferStream.php on line 17
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/CachingStream.php on line 13
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/AppendStream.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/AppendStream.php on line 14
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/FnStream.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/FnStream.php on line 16
+[20-Nov-2026 04:30:14 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/DroppingStream.php on line 13
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\RequestFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/HttpFactory.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/HttpFactory.php on line 26
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/InflateStream.php on line 20
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/LimitStream.php on line 12
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/LazyOpenStream.php on line 13
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/MultipartStream.php on line 13
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/NoSeekStream.php on line 12
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/PumpStream.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/PumpStream.php on line 19
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Psr7\Request" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/ServerRequest.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/ServerRequest.php on line 27
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\MessageTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Request.php on line 15
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\MessageTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Response.php on line 13
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UploadedFileInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/UploadedFile.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/UploadedFile.php on line 12
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Stream.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Stream.php on line 12
+[20-Nov-2026 04:30:15 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Uri.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Uri.php on line 17
+[20-Nov-2026 04:31:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/BufferStream.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/BufferStream.php on line 17
+[20-Nov-2026 04:31:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/AppendStream.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/AppendStream.php on line 14
+[20-Nov-2026 04:31:38 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/CachingStream.php on line 13
+[20-Nov-2026 04:31:38 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/DroppingStream.php on line 13
+[20-Nov-2026 04:31:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/FnStream.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/FnStream.php on line 16
+[20-Nov-2026 04:31:38 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/LimitStream.php on line 12
+[20-Nov-2026 04:31:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\RequestFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/HttpFactory.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/HttpFactory.php on line 26
+[20-Nov-2026 04:31:39 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/InflateStream.php on line 20
+[20-Nov-2026 04:31:39 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/LazyOpenStream.php on line 13
+[20-Nov-2026 04:31:39 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/NoSeekStream.php on line 12
+[20-Nov-2026 04:31:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/PumpStream.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/PumpStream.php on line 19
+[20-Nov-2026 04:31:39 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\MessageTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Request.php on line 15
+[20-Nov-2026 04:31:40 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\StreamDecoratorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/MultipartStream.php on line 13
+[20-Nov-2026 04:31:40 UTC] PHP Fatal error:  Trait "GuzzleHttp\Psr7\MessageTrait" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Response.php on line 13
+[20-Nov-2026 04:31:40 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\StreamInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Stream.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Stream.php on line 12
+[20-Nov-2026 04:31:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Uri.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/Uri.php on line 17
+[20-Nov-2026 04:31:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UploadedFileInterface" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/UploadedFile.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/UploadedFile.php on line 12
+[20-Nov-2026 04:31:41 UTC] PHP Fatal error:  Uncaught Error: Class "GuzzleHttp\Psr7\Request" not found in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/ServerRequest.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/guzzlehttp/psr7/src/ServerRequest.php on line 27

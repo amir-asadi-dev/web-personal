@@ -1,0 +1,108 @@
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20
+[20-Nov-2026 04:33:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/HttpTransportException.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/HttpTransportException.php on line 19
+[20-Nov-2026 04:33:18 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\InvalidArgumentException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/IncompleteDsnException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/IncompleteDsnException.php on line 17
+[20-Nov-2026 04:33:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/InvalidArgumentException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/InvalidArgumentException.php on line 17
+[20-Nov-2026 04:33:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/LogicException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/LogicException.php on line 17
+[20-Nov-2026 04:33:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/RuntimeException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/RuntimeException.php on line 17
+[20-Nov-2026 04:33:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\RuntimeException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportException.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportException.php on line 17
+[20-Nov-2026 04:33:19 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Mailer\Exception\ExceptionInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/TransportExceptionInterface.php on line 17
+[20-Nov-2026 04:33:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\TransportException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnexpectedResponseException.php on line 14
+[20-Nov-2026 04:33:19 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Mailer\Exception\LogicException" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/Exception/UnsupportedSchemeException.php on line 20

@@ -1,0 +1,60 @@
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[17-Nov-2026 12:10:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[20-Nov-2026 04:31:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[20-Nov-2026 04:31:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[20-Nov-2026 04:31:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[20-Nov-2026 04:31:13 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22
+[20-Nov-2026 04:31:13 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[20-Nov-2026 04:34:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/AbstractDumper.php on line 22
+[20-Nov-2026 04:34:09 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\AbstractDumper" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/CliDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/CliDumper.php on line 23
+[20-Nov-2026 04:34:09 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ContextualizedDumper.php on line 20
+[20-Nov-2026 04:34:10 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\VarDumper\Dumper\DataDumperInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ServerDumper.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/ServerDumper.php on line 23
+[20-Nov-2026 04:34:10 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\VarDumper\Dumper\CliDumper" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/var-dumper/Dumper/HtmlDumper.php on line 22

@@ -1,0 +1,99 @@
+[17-Nov-2026 12:09:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/DataCollectorTranslator.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/DataCollectorTranslator.php on line 23
+[17-Nov-2026 12:09:38 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[17-Nov-2026 12:09:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[17-Nov-2026 12:09:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LoggingTranslator.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LoggingTranslator.php on line 21
+[17-Nov-2026 12:09:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[17-Nov-2026 12:09:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[17-Nov-2026 12:09:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Translator.php on line 34
+[17-Nov-2026 12:09:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/PseudoLocalizationTranslator.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 20
+[17-Nov-2026 12:09:39 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatorBag.php on line 17
+[20-Nov-2026 04:30:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/DataCollectorTranslator.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/DataCollectorTranslator.php on line 23
+[20-Nov-2026 04:30:07 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[20-Nov-2026 04:30:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[20-Nov-2026 04:30:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LoggingTranslator.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LoggingTranslator.php on line 21
+[20-Nov-2026 04:30:07 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[20-Nov-2026 04:30:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[20-Nov-2026 04:30:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/PseudoLocalizationTranslator.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 20
+[20-Nov-2026 04:30:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Translator.php on line 34
+[20-Nov-2026 04:30:08 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatorBag.php on line 17
+[20-Nov-2026 04:30:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/DataCollectorTranslator.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/DataCollectorTranslator.php on line 23
+[20-Nov-2026 04:30:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\LocaleAwareInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LocaleSwitcher.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LocaleSwitcher.php on line 20
+[20-Nov-2026 04:30:42 UTC] PHP Fatal error:  Trait "Symfony\Contracts\Translation\TranslatorTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/IdentityTranslator.php on line 23
+[20-Nov-2026 04:30:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/PseudoLocalizationTranslator.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/PseudoLocalizationTranslator.php on line 20
+[20-Nov-2026 04:30:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LoggingTranslator.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/LoggingTranslator.php on line 21
+[20-Nov-2026 04:30:42 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\MessageCatalogueInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/MessageCatalogue.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/MessageCatalogue.php on line 20
+[20-Nov-2026 04:30:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatableInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatableMessage.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatableMessage.php on line 20
+[20-Nov-2026 04:30:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Translation\TranslatorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Translator.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/Translator.php on line 34
+[20-Nov-2026 04:30:43 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Translation\TranslatorBagInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatorBag.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/translation/TranslatorBag.php on line 17

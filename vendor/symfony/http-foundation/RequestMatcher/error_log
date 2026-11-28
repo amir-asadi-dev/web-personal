@@ -1,0 +1,132 @@
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HeaderRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HeaderRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/AttributesRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/AttributesRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/ExpressionRequestMatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/ExpressionRequestMatcher.php on line 24
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HostRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HostRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IpsRequestMatcher.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IpsRequestMatcher.php on line 23
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IsJsonRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IsJsonRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/MethodRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/MethodRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PathRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PathRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PortRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PortRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/QueryParameterRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/QueryParameterRequestMatcher.php on line 22
+[17-Nov-2026 12:10:25 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/SchemeRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/SchemeRequestMatcher.php on line 22
+[20-Nov-2026 04:30:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/AttributesRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/AttributesRequestMatcher.php on line 22
+[20-Nov-2026 04:30:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/ExpressionRequestMatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/ExpressionRequestMatcher.php on line 24
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HeaderRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HeaderRequestMatcher.php on line 22
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HostRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HostRequestMatcher.php on line 22
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IpsRequestMatcher.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IpsRequestMatcher.php on line 23
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IsJsonRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IsJsonRequestMatcher.php on line 22
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/MethodRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/MethodRequestMatcher.php on line 22
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PathRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PathRequestMatcher.php on line 22
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PortRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PortRequestMatcher.php on line 22
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/QueryParameterRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/QueryParameterRequestMatcher.php on line 22
+[20-Nov-2026 04:30:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/SchemeRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/SchemeRequestMatcher.php on line 22
+[20-Nov-2026 04:32:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HeaderRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HeaderRequestMatcher.php on line 22
+[20-Nov-2026 04:32:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/AttributesRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/AttributesRequestMatcher.php on line 22
+[20-Nov-2026 04:32:45 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/ExpressionRequestMatcher.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/ExpressionRequestMatcher.php on line 24
+[20-Nov-2026 04:32:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HostRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/HostRequestMatcher.php on line 22
+[20-Nov-2026 04:32:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IpsRequestMatcher.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IpsRequestMatcher.php on line 23
+[20-Nov-2026 04:32:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IsJsonRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/IsJsonRequestMatcher.php on line 22
+[20-Nov-2026 04:32:46 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/MethodRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/MethodRequestMatcher.php on line 22
+[20-Nov-2026 04:32:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PathRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PathRequestMatcher.php on line 22
+[20-Nov-2026 04:32:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PortRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/PortRequestMatcher.php on line 22
+[20-Nov-2026 04:32:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/QueryParameterRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/QueryParameterRequestMatcher.php on line 22
+[20-Nov-2026 04:32:47 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpFoundation\RequestMatcherInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/SchemeRequestMatcher.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-foundation/RequestMatcher/SchemeRequestMatcher.php on line 22

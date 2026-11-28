@@ -1,0 +1,48 @@
+[17-Nov-2026 12:10:12 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionClosure" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/ExecutionLoopClosure.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/ExecutionLoopClosure.php on line 23
+[17-Nov-2026 12:10:12 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Application" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/Shell.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/Shell.php on line 57
+[17-Nov-2026 12:10:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\EnvInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SuperglobalsEnv.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SuperglobalsEnv.php on line 17
+[17-Nov-2026 12:10:12 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\EnvInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SystemEnv.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SystemEnv.php on line 17
+[20-Nov-2026 04:30:41 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionClosure" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/ExecutionLoopClosure.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/ExecutionLoopClosure.php on line 23
+[20-Nov-2026 04:30:41 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Application" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/Shell.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/Shell.php on line 57
+[20-Nov-2026 04:30:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\EnvInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SystemEnv.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SystemEnv.php on line 17
+[20-Nov-2026 04:30:41 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\EnvInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SuperglobalsEnv.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SuperglobalsEnv.php on line 17
+[20-Nov-2026 04:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Psy\ExecutionClosure" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/ExecutionLoopClosure.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/ExecutionLoopClosure.php on line 23
+[20-Nov-2026 04:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Application" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/Shell.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/Shell.php on line 57
+[20-Nov-2026 04:31:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\EnvInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SystemEnv.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SystemEnv.php on line 17
+[20-Nov-2026 04:31:58 UTC] PHP Fatal error:  Uncaught Error: Interface "Psy\EnvInterface" not found in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SuperglobalsEnv.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psy/psysh/src/SuperglobalsEnv.php on line 17

@@ -1,0 +1,144 @@
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ConfigDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ConfigDataCollector.php on line 26
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/AjaxDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/AjaxDataCollector.php on line 22
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\DataCollector\DataCollectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollector.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollector.php on line 29
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollectorInterface.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollectorInterface.php on line 23
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DumpDataCollector.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DumpDataCollector.php on line 32
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/EventDataCollector.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/EventDataCollector.php on line 29
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ExceptionDataCollector.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ExceptionDataCollector.php on line 23
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RouterDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RouterDataCollector.php on line 22
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/MemoryDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/MemoryDataCollector.php on line 22
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/LoggerDataCollector.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/LoggerDataCollector.php on line 27
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RequestDataCollector.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RequestDataCollector.php on line 32
+[17-Nov-2026 12:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/TimeDataCollector.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/TimeDataCollector.php on line 25
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ConfigDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ConfigDataCollector.php on line 26
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/AjaxDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/AjaxDataCollector.php on line 22
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\DataCollector\DataCollectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollector.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollector.php on line 29
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollectorInterface.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollectorInterface.php on line 23
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DumpDataCollector.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DumpDataCollector.php on line 32
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ExceptionDataCollector.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ExceptionDataCollector.php on line 23
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/EventDataCollector.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/EventDataCollector.php on line 29
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/LoggerDataCollector.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/LoggerDataCollector.php on line 27
+[20-Nov-2026 04:30:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RouterDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RouterDataCollector.php on line 22
+[20-Nov-2026 04:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/MemoryDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/MemoryDataCollector.php on line 22
+[20-Nov-2026 04:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RequestDataCollector.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RequestDataCollector.php on line 32
+[20-Nov-2026 04:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/TimeDataCollector.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/TimeDataCollector.php on line 25
+[20-Nov-2026 04:32:54 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\HttpKernel\DataCollector\DataCollectorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollector.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollector.php on line 29
+[20-Nov-2026 04:32:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DumpDataCollector.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DumpDataCollector.php on line 32
+[20-Nov-2026 04:32:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ConfigDataCollector.php:26
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ConfigDataCollector.php on line 26
+[20-Nov-2026 04:32:54 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/AjaxDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/AjaxDataCollector.php on line 22
+[20-Nov-2026 04:32:55 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ResetInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollectorInterface.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/DataCollectorInterface.php on line 23
+[20-Nov-2026 04:32:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/EventDataCollector.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/EventDataCollector.php on line 29
+[20-Nov-2026 04:32:55 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ExceptionDataCollector.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/ExceptionDataCollector.php on line 23
+[20-Nov-2026 04:32:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RouterDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RouterDataCollector.php on line 22
+[20-Nov-2026 04:32:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/LoggerDataCollector.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/LoggerDataCollector.php on line 27
+[20-Nov-2026 04:32:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RequestDataCollector.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/RequestDataCollector.php on line 32
+[20-Nov-2026 04:32:56 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/MemoryDataCollector.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/MemoryDataCollector.php on line 22
+[20-Nov-2026 04:32:57 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\HttpKernel\DataCollector\DataCollector" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/TimeDataCollector.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/http-kernel/DataCollector/TimeDataCollector.php on line 25

@@ -1,0 +1,84 @@
+[17-Nov-2026 12:10:31 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/DkimSignedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/DkimSignedMessageListener.php on line 24
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageLoggerListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageLoggerListener.php on line 24
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/EnvelopeListener.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/EnvelopeListener.php on line 25
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageListener.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageListener.php on line 28
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessengerTransportListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessengerTransportListener.php on line 24
+[17-Nov-2026 12:10:32 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeSignedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeSignedMessageListener.php on line 24
+[17-Nov-2026 12:10:33 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeEncryptedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeEncryptedMessageListener.php on line 24
+[20-Nov-2026 04:31:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/DkimSignedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/DkimSignedMessageListener.php on line 24
+[20-Nov-2026 04:31:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/EnvelopeListener.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/EnvelopeListener.php on line 25
+[20-Nov-2026 04:31:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageListener.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageListener.php on line 28
+[20-Nov-2026 04:31:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageLoggerListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageLoggerListener.php on line 24
+[20-Nov-2026 04:31:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessengerTransportListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessengerTransportListener.php on line 24
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeEncryptedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeEncryptedMessageListener.php on line 24
+[20-Nov-2026 04:31:03 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeSignedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeSignedMessageListener.php on line 24
+[20-Nov-2026 04:33:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/EnvelopeListener.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/EnvelopeListener.php on line 25
+[20-Nov-2026 04:33:16 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/DkimSignedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/DkimSignedMessageListener.php on line 24
+[20-Nov-2026 04:33:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageListener.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageListener.php on line 28
+[20-Nov-2026 04:33:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessengerTransportListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessengerTransportListener.php on line 24
+[20-Nov-2026 04:33:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageLoggerListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/MessageLoggerListener.php on line 24
+[20-Nov-2026 04:33:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeEncryptedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeEncryptedMessageListener.php on line 24
+[20-Nov-2026 04:33:18 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\EventDispatcher\EventSubscriberInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeSignedMessageListener.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/mailer/EventListener/SmimeSignedMessageListener.php on line 24

@@ -1,0 +1,6 @@
+[17-Nov-2026 12:10:21 UTC] PHP Fatal error:  Trait "Symfony\Component\Console\Tester\TesterTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Tester/ApplicationTester.php on line 27
+[17-Nov-2026 12:10:21 UTC] PHP Fatal error:  Trait "Symfony\Component\Console\Tester\TesterTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Tester/CommandTester.php on line 23
+[20-Nov-2026 04:30:52 UTC] PHP Fatal error:  Trait "Symfony\Component\Console\Tester\TesterTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Tester/ApplicationTester.php on line 27
+[20-Nov-2026 04:30:52 UTC] PHP Fatal error:  Trait "Symfony\Component\Console\Tester\TesterTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Tester/CommandTester.php on line 23
+[20-Nov-2026 04:32:29 UTC] PHP Fatal error:  Trait "Symfony\Component\Console\Tester\TesterTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Tester/ApplicationTester.php on line 27
+[20-Nov-2026 04:32:30 UTC] PHP Fatal error:  Trait "Symfony\Component\Console\Tester\TesterTrait" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Tester/CommandTester.php on line 23

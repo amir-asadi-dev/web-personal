@@ -1,0 +1,12 @@
+[17-Nov-2026 12:10:02 UTC] PHP Fatal error:  Uncaught Error: Class "Whoops\Handler\Handler" not found in /home/asadidev/public_html/webpersonal/vendor/nunomaduro/collision/src/Handler.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nunomaduro/collision/src/Handler.php on line 15
+[20-Nov-2026 04:30:33 UTC] PHP Fatal error:  Uncaught Error: Class "Whoops\Handler\Handler" not found in /home/asadidev/public_html/webpersonal/vendor/nunomaduro/collision/src/Handler.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nunomaduro/collision/src/Handler.php on line 15
+[20-Nov-2026 04:31:43 UTC] PHP Fatal error:  Uncaught Error: Class "Whoops\Handler\Handler" not found in /home/asadidev/public_html/webpersonal/vendor/nunomaduro/collision/src/Handler.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/nunomaduro/collision/src/Handler.php on line 15

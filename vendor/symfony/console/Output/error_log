@@ -1,0 +1,96 @@
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/NullOutput.php on line 25
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/Output.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/Output.php on line 31
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[17-Nov-2026 12:10:20 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/NullOutput.php on line 25
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/Output.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/Output.php on line 31
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[20-Nov-2026 04:30:51 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22
+[20-Nov-2026 04:32:26 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/BufferedOutput.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/BufferedOutput.php on line 17
+[20-Nov-2026 04:32:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutputInterface.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutputInterface.php on line 20
+[20-Nov-2026 04:32:26 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/NullOutput.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/NullOutput.php on line 25
+[20-Nov-2026 04:32:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleOutput.php on line 30
+[20-Nov-2026 04:32:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\StreamOutput" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleSectionOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/ConsoleSectionOutput.php on line 22
+[20-Nov-2026 04:32:27 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Output\OutputInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/Output.php:31
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/Output.php on line 31
+[20-Nov-2026 04:32:27 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/StreamOutput.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/StreamOutput.php on line 30
+[20-Nov-2026 04:32:28 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Output\Output" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/TrimmedBufferOutput.php:22
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Output/TrimmedBufferOutput.php on line 22

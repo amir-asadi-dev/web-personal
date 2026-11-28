@@ -1,0 +1,36 @@
+[17-Nov-2026 12:09:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ServiceProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceCollectionInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceCollectionInterface.php on line 24
+[17-Nov-2026 12:09:36 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Container\ContainerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceProviderInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceProviderInterface.php on line 24
+[17-Nov-2026 12:09:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Contracts\Service\trigger_deprecation() in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceSubscriberTrait.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceSubscriberTrait.php on line 18
+[20-Nov-2026 04:30:01 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ServiceProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceCollectionInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceCollectionInterface.php on line 24
+[20-Nov-2026 04:30:02 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Container\ContainerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceProviderInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceProviderInterface.php on line 24
+[20-Nov-2026 04:30:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Contracts\Service\trigger_deprecation() in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceSubscriberTrait.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceSubscriberTrait.php on line 18
+[20-Nov-2026 04:30:37 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Contracts\Service\ServiceProviderInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceCollectionInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceCollectionInterface.php on line 24
+[20-Nov-2026 04:30:38 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Container\ContainerInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceProviderInterface.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceProviderInterface.php on line 24
+[20-Nov-2026 04:30:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Symfony\Contracts\Service\trigger_deprecation() in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceSubscriberTrait.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/service-contracts/ServiceSubscriberTrait.php on line 18

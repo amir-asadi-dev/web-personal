@@ -1,0 +1,36 @@
+[17-Nov-2026 12:09:49 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\MarkdownConverter" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/CommonMarkConverter.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/CommonMarkConverter.php on line 25
+[17-Nov-2026 12:09:49 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\ConverterInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/MarkdownConverter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/MarkdownConverter.php on line 24
+[17-Nov-2026 12:09:49 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\MarkdownConverter" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/GithubFlavoredMarkdownConverter.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/GithubFlavoredMarkdownConverter.php on line 23
+[20-Nov-2026 04:30:24 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\MarkdownConverter" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/CommonMarkConverter.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/CommonMarkConverter.php on line 25
+[20-Nov-2026 04:30:24 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\MarkdownConverter" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/GithubFlavoredMarkdownConverter.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/GithubFlavoredMarkdownConverter.php on line 23
+[20-Nov-2026 04:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\ConverterInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/MarkdownConverter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/MarkdownConverter.php on line 24
+[20-Nov-2026 04:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\MarkdownConverter" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/CommonMarkConverter.php:25
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/CommonMarkConverter.php on line 25
+[20-Nov-2026 04:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "League\CommonMark\MarkdownConverter" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/GithubFlavoredMarkdownConverter.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/GithubFlavoredMarkdownConverter.php on line 23
+[20-Nov-2026 04:31:16 UTC] PHP Fatal error:  Uncaught Error: Interface "League\CommonMark\ConverterInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/MarkdownConverter.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/commonmark/src/MarkdownConverter.php on line 24

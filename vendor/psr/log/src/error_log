@@ -1,0 +1,15 @@
+[17-Nov-2026 12:10:10 UTC] PHP Fatal error:  Trait "Psr\Log\LoggerTrait" not found in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/AbstractLogger.php on line 12
+[17-Nov-2026 12:10:10 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/NullLogger.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/NullLogger.php on line 13
+[20-Nov-2026 04:30:44 UTC] PHP Fatal error:  Trait "Psr\Log\LoggerTrait" not found in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/AbstractLogger.php on line 12
+[20-Nov-2026 04:30:44 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/NullLogger.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/NullLogger.php on line 13
+[20-Nov-2026 04:31:54 UTC] PHP Fatal error:  Trait "Psr\Log\LoggerTrait" not found in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/AbstractLogger.php on line 12
+[20-Nov-2026 04:31:54 UTC] PHP Fatal error:  Uncaught Error: Class "Psr\Log\AbstractLogger" not found in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/NullLogger.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/psr/log/src/NullLogger.php on line 13

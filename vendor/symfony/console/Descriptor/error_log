@@ -1,0 +1,72 @@
+[17-Nov-2026 12:10:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/JsonDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/JsonDescriptor.php on line 27
+[17-Nov-2026 12:10:17 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Descriptor\DescriptorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/Descriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/Descriptor.php on line 27
+[17-Nov-2026 12:10:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/MarkdownDescriptor.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/MarkdownDescriptor.php on line 29
+[17-Nov-2026 12:10:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/TextDescriptor.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/TextDescriptor.php on line 29
+[17-Nov-2026 12:10:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/ReStructuredTextDescriptor.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/ReStructuredTextDescriptor.php on line 23
+[17-Nov-2026 12:10:17 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/XmlDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/XmlDescriptor.php on line 27
+[20-Nov-2026 04:30:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Descriptor\DescriptorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/Descriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/Descriptor.php on line 27
+[20-Nov-2026 04:30:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/JsonDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/JsonDescriptor.php on line 27
+[20-Nov-2026 04:30:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/TextDescriptor.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/TextDescriptor.php on line 29
+[20-Nov-2026 04:30:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/MarkdownDescriptor.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/MarkdownDescriptor.php on line 29
+[20-Nov-2026 04:30:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/ReStructuredTextDescriptor.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/ReStructuredTextDescriptor.php on line 23
+[20-Nov-2026 04:30:48 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/XmlDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/XmlDescriptor.php on line 27
+[20-Nov-2026 04:32:14 UTC] PHP Fatal error:  Uncaught Error: Interface "Symfony\Component\Console\Descriptor\DescriptorInterface" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/Descriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/Descriptor.php on line 27
+[20-Nov-2026 04:32:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/JsonDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/JsonDescriptor.php on line 27
+[20-Nov-2026 04:32:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/ReStructuredTextDescriptor.php:23
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/ReStructuredTextDescriptor.php on line 23
+[20-Nov-2026 04:32:15 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/MarkdownDescriptor.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/MarkdownDescriptor.php on line 29
+[20-Nov-2026 04:32:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/XmlDescriptor.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/XmlDescriptor.php on line 27
+[20-Nov-2026 04:32:16 UTC] PHP Fatal error:  Uncaught Error: Class "Symfony\Component\Console\Descriptor\Descriptor" not found in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/TextDescriptor.php:29
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/symfony/console/Descriptor/TextDescriptor.php on line 29

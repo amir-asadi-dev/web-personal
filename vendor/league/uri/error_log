@@ -1,0 +1,80 @@
+[17-Nov-2026 12:08:47 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriAccess" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php on line 44
+[17-Nov-2026 12:08:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php on line 28
+[17-Nov-2026 12:08:48 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php on line 19
+[17-Nov-2026 12:08:48 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php on line 64
+[20-Nov-2026 04:29:04 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriAccess" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php on line 44
+[20-Nov-2026 04:29:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php on line 28
+[20-Nov-2026 04:29:04 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php on line 19
+[20-Nov-2026 04:29:04 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php on line 64
+[20-Nov-2026 04:29:22 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriAccess" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php on line 44
+[20-Nov-2026 04:29:22 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php on line 64
+[20-Nov-2026 04:29:22 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php on line 28
+[20-Nov-2026 04:29:23 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php on line 19
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php on line 28
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriAccess" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php on line 44
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php on line 19
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Http.php on line 28
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriAccess" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/BaseUri.php on line 44
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "Psr\Http\Message\UriFactoryInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/HttpFactory.php on line 19
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php on line 64
+[26-Nov-2026 21:30:24 UTC] PHP Fatal error:  Uncaught Error: Interface "League\Uri\Contracts\UriInterface" not found in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php:64
+Stack trace:
+#0 {main}
+  thrown in /home/asadidev/public_html/webpersonal/vendor/league/uri/Uri.php on line 64
