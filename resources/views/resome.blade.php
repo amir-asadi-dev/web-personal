@@ -240,11 +240,7 @@
                         طراحی و پیاده‌سازی وب‌سایت‌های پویا، فروشگاه‌های اینترنتی و 
                         پنل‌های مدیریتی با استفاده از فریم‌ورک قدرتمند **Laravel** و معماری MVC.
                     </p>
-                    <div class="mx-auto my-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 bounce" viewBox="0 0 448 512">
-                            <path fill="white" d="M7.4 273.4C2.7 268.8 0 262.6 0 256s2.7-12.8 7.4-17.4l176-168c9.6-9.2 24.8-8.8 33.9 .8s8.8 24.8-.8 33.9L83.9 232 424 232c13.3 0 24 10.7 24 24s-10.7 24-24 24L83.9 280 216.6 406.6c9.6 9.2 9.9 24.3 .8 33.9s-24.3 9.9-33.9 .8l-176-168z"/>
-                        </svg>
-                    </div>
+                  
                 </div>
 
                 <div class="group h-[320px] w-full bg-[#111111] relative flex flex-col items-center z-0 service-card reveal sparkle">
@@ -257,11 +253,7 @@
                     <p class="text-white text-[20px] text-center w-8/10 text-[#8987a3] leading-10">
                         طراحی رابط‌های کاربری مدرن، واکنش‌گرا و جذاب با **Tailwind CSS** و **CSS3**. بهینه‌سازی تجربه کاربری و افزایش نرخ تعامل.
                     </p>
-                    <div class="mx-auto my-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 bounce" viewBox="0 0 448 512">
-                            <path fill="white" d="M7.4 273.4C2.7 268.8 0 262.6 0 256s2.7-12.8 7.4-17.4l176-168c9.6-9.2 24.8-8.8 33.9 .8s8.8 24.8-.8 33.9L83.9 232 424 232c13.3 0 24 10.7 24 24s-10.7 24-24 24L83.9 280 216.6 406.6c9.6 9.2 9.9 24.3 .8 33.9s-24.3 9.9-33.9 .8l-176-168z"/>
-                        </svg>
-                    </div>
+                  
                 </div>
 
                 <div class="group h-[320px] w-full bg-[#111111] relative flex flex-col items-center z-0 service-card reveal sparkle">
@@ -274,11 +266,7 @@
                     <p class="text-white text-[20px] text-center w-8/10 text-[#8987a3] leading-10">
                         توسعه تعاملات پویا، انیمیشن‌ها و منطق سمت کاربر با **JavaScript (ES6+)**، **jQuery** و **AJAX** برای وب‌سایت‌های سریع و روان.
                     </p>
-                    <div class="mx-auto my-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 bounce" viewBox="0 0 448 512">
-                            <path fill="white" d="M7.4 273.4C2.7 268.8 0 262.6 0 256s2.7-12.8 7.4-17.4l176-168c9.6-9.2 24.8-8.8 33.9 .8s8.8 24.8-.8 33.9L83.9 232 424 232c13.3 0 24 10.7 24 24s-10.7 24-24 24L83.9 280 216.6 406.6c9.6 9.2 9.9 24.3 .8 33.9s-24.3 9.9-33.9 .8l-176-168z"/>
-                        </svg>
-                    </div>
+                  
                 </div>
 
                 <div class="group h-[320px] w-full bg-[#111111] relative flex flex-col items-center z-0 service-card reveal sparkle">
@@ -291,11 +279,7 @@
                     <p class="text-white text-[20px] text-center w-8/10 text-[#8987a3] leading-10">
                         ساخت **RESTful API**های امن و قدرتمند با Laravel، و طراحی پنل‌های مدیریتی سفارشی برای کنترل کامل وب‌سایت.
                     </p>
-                    <div class="mx-auto my-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 bounce" viewBox="0 0 448 512">
-                            <path fill="white" d="M7.4 273.4C2.7 268.8 0 262.6 0 256s2.7-12.8 7.4-17.4l176-168c9.6-9.2 24.8-8.8 33.9 .8s8.8 24.8-.8 33.9L83.9 232 424 232c13.3 0 24 10.7 24 24s-10.7 24-24 24L83.9 280 216.6 406.6c9.6 9.2 9.9 24.3 .8 33.9s-24.3 9.9-33.9 .8l-176-168z"/>
-                        </svg>
-                    </div>
+                  
                 </div>
 
                 <div class="group h-[320px] w-full bg-[#111111] relative flex flex-col items-center z-0 service-card reveal sparkle">
@@ -308,11 +292,7 @@
                     <p class="text-white text-[20px] text-center w-8/10 text-[#8987a3] leading-10">
                         بهینه‌سازی سرعت بارگذاری، سئو فنی، امنیت در برابر حملات رایج و پیاده‌سازی بهترین روش‌های برنامه‌نویسی امن.
                     </p>
-                    <div class="mx-auto my-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 bounce mt-9" viewBox="0 0 448 512">
-                            <path fill="white" d="M7.4 273.4C2.7 268.8 0 262.6 0 256s2.7-12.8 7.4-17.4l176-168c9.6-9.2 24.8-8.8 33.9 .8s8.8 24.8-.8 33.9L83.9 232 424 232c13.3 0 24 10.7 24 24s-10.7 24-24 24L83.9 280 216.6 406.6c9.6 9.2 9.9 24.3 .8 33.9s-24.3 9.9-33.9 .8l-176-168z"/>
-                        </svg>
-                    </div>
+                    
                 </div>
 
                 <div class="group h-[320px]  w-full bg-[#111111] relative flex flex-col items-center z-0 service-card reveal sparkle">
@@ -325,11 +305,7 @@
                     <p class="text-white text-[20px] text-center w-8/10 text-[#8987a3] leading-10">
                         ارائه مشاوره فنی در انتخاب تکنولوژی مناسب، عیب‌یابی، رفع باگ و پشتیبانی ۲۴/۷ از پروژه‌های شما.
                     </p>
-                    <div class="mx-auto my-10">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 bounce mt-9" viewBox="0 0 448 512">
-                            <path fill="white" d="M7.4 273.4C2.7 268.8 0 262.6 0 256s2.7-12.8 7.4-17.4l176-168c9.6-9.2 24.8-8.8 33.9 .8s8.8 24.8-.8 33.9L83.9 232 424 232c13.3 0 24 10.7 24 24s-10.7 24-24 24L83.9 280 216.6 406.6c9.6 9.2 9.9 24.3 .8 33.9s-24.3 9.9-33.9 .8l-176-168z"/>
-                        </svg>
-                    </div>
+                   
                 </div>
             </div>
         </div>
@@ -345,7 +321,7 @@
             <div class='w-10/12 mx-auto flex justify-center items-center mb-10 reveal'>
                 <div class='flex flex-col gap-2 text-center items-center p-2'>
                     <span class='text-[#04C37F] text-13px neon'>پروژه های تکمیل شده ما</span>
-                    <span class='text-4xl font-bold mb-10 text-[#FFFFFF]' id="project">پروژه های مدرن</span>
+                    <span class='text-4xl font-bold mb-10 text-[#FFFFFF]' id="project">نمونه کار ها</span>
                     <div class="w-20 relative bg-[#20c997] h-1 rounded-lg mt-10">
                         <div class="w-4 h-1.5 animateLeft border-black border-x-4"></div>
                     </div>
@@ -355,7 +331,7 @@
             <div class='max-w-full min-w-full py-1 flex gap-8 overflow-x-scroll ' style="scrollbar-width:none;">
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://caffegreen.com" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/caffegreen.png')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/caffegreen.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت کافه گرین</span>
@@ -364,7 +340,7 @@
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://taskbonab.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/taskup.png')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/taskup.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت دانشگاه بناب</span>
@@ -373,7 +349,7 @@
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://technoneon.com" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/technoneon.png')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/technoneon.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت دنیای تکنولوژی</span>
@@ -383,7 +359,7 @@
 
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://mrshimy.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/mrsimy.png')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/mrsimy.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت مستر شیمی</span>
@@ -395,7 +371,7 @@
 
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://rinteach.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/rinTeach.png')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/rinTeach.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>رین تیچ</span>
@@ -403,8 +379,8 @@
                     </div>
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
-                    <a href="https://vafadarteb.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/vafadarteb.webp')}}" alt="img">
+                    <a href="https://vafadarteb.com" class='absolute'>
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/vafadarteb.webp')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت تجهیزات پزشکی وفادار</span>
@@ -413,7 +389,7 @@
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://baskoolderakhti.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/Screenshot (26).png')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/Screenshot (26).png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت تجهیزات ترازوی درختی</span>
@@ -421,8 +397,8 @@
                     </div>
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
-                    <a href="https://sattarigold.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/sattarigold.png')}}" alt="img">
+                    <a href="https://mrolyafam.ir/sattari-gold/public" class='absolute'>
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/sattarigold.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت طلای ستاری</span>
@@ -430,8 +406,8 @@
                     </div>
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
-                    <a href="https://shahrpashm.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/shahrpashm.png')}}" alt="img">
+                    <a href="https://shahrpashm.com" class='absolute'>
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/shahrpashm.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت شهر پشم</span>
@@ -440,7 +416,7 @@
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://tababook.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/tababook.png')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/tababook.png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت طبا بوک</span>
@@ -448,8 +424,8 @@
                     </div>
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
-                    <a href="https://tababook.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/sinthomme (2).png')}}" alt="img">
+                    <a href="https://sinthomme.com" class='absolute'>
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/sinthomme (2).png')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سینثام</span>
@@ -458,7 +434,7 @@
                 </div>
                 <div class='parent_element lg:min-w-90 lg:max-w-90 lg:min-h-100 lg:max-h-100 md:min-w-124 md:max-w-124 md:min-h-138 md:max-h-138 min-w-74 max-w-74 min-h-82 max-h-82 relative'>
                     <a href="https://rinso.ir" class='absolute'>
-                        <img class='image_child_element grayscale-[100%] duration-200 transition-all' src="{{asset('assets/img/ringa.webp')}}" alt="img">
+                        <img class='image_child_element  duration-200 transition-all' src="{{asset('assets/img/ringa.webp')}}" alt="img">
                     </a>
                     <div class='span_child_element absolute lg:max-w-11/12 md:w-9/12 w-10/12 bg-black flex flex-col lg:py-[11px] md:py-[31px] py-[13.5px] gap-4 z-2 lg:top-74 md:top-102 top-55'>
                         <span class='mt-5 mr-10 text-xl text-[#FFFFFF] font-bold z-3'>سایت رینسو</span>
@@ -561,15 +537,11 @@
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/17958490896806411292025015088745.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/17958490896806411292025015088745.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
 
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">محمد منتظمی</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس طراح سایت تخصص در مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        با بیش از ۱۰ سال تجربه در مدیریت پروژه‌ها.
-                    </p>
-
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
 
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
@@ -591,13 +563,10 @@
                 <!-- ===== عضو ۲ ===== -->
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_94834951775744 (1).jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_94834951775744 (1).jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">محمد افتخاری</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس طراح سایت تخصص در مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در توسعه وب با Laravel و Vue.js.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -618,13 +587,34 @@
                 <!-- ===== عضو ۳ ===== -->
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/17958483660217319087045062697197.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/17958483660217319087045062697197.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">محمد رضا علیافام</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس طراح سایت تخصص در مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        طراح خلاق با بیش از ۶ سال تجربه.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
+                    <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
+                    <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
+                        <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" class="w-3 sm:w-3.5 fill-white"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"/></svg>
+                        </a>
+                        <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" class="w-3 sm:w-3.5 fill-white"><path d="M459.37 151.716c.325 4.548.325 9.097.325 13.645 0 138.72-105.583 298.558-298.558 298.558-59.452 0-114.68-17.219-161.137-47.106 8.447.974 16.568 1.299 25.34 1.299 49.055 0 94.213-16.568 130.274-44.832-46.132-.975-84.792-31.188-98.112-72.772 6.498.974 12.995 1.624 19.818 1.624 9.421 0 18.843-1.3 27.614-3.573-48.081-9.747-84.143-51.98-84.143-102.985v-1.299c13.969 7.797 30.214 12.67 47.431 13.319-28.264-18.843-46.781-51.005-46.781-87.391 0-19.492 5.197-37.36 14.294-52.954 51.655 63.675 129.3 105.258 216.365 109.807-1.624-7.797-2.599-15.918-2.599-24.04 0-57.828 46.782-104.934 104.934-104.934 30.213 0 57.502 12.67 76.67 33.137 23.715-4.548 46.456-13.32 66.599-25.34-7.798 24.366-24.366 44.833-46.132 57.827 21.117-2.273 41.584-8.122 60.426-16.243-14.292 20.791-32.161 39.308-52.628 54.253z"/></svg>
+                        </a>
+                        <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512" class="w-3 sm:w-3.5 fill-white"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+                        </a>
+                        <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" class="w-3 sm:w-3.5 fill-white"><path d="M232 237.2c31.8-15.2 48.4-38.2 48.4-74 0-70.6-52.6-87.8-113.3-87.8H0v354.4h171.8c64.4 0 124.9-30.9 124.9-102.9 0-44.5-21.1-77.4-64.7-89.7zM77.9 135.9H151c28.1 0 53.4 7.9 53.4 40.5 0 30.1-19.7 42.2-47.5 42.2h-79v-82.7zm83.3 233.7H77.9V272h84.9c34.3 0 56 14.3 56 50.6 0 35.8-25.9 47-57.6 47zm358.5-240.7H376V94h143.7v34.9zM576 305.2c0-75.9-44.4-139.2-124.9-139.2-78.2 0-131.3 58.8-131.3 135.8 0 79.9 50.3 134.7 131.3 134.7 61.3 0 101-27.6 120.1-86.3H509c-6.7 21.9-34.3 33.5-55.7 33.5-41.3 0-63-24.2-63-65.3h185.1c.3-4.2.6-8.7.6-13.2zM390.4 274c2.3-33.7 24.7-54.8 58.5-54.8 35.4 0 53.2 20.8 56.2 54.8H390.4z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+
+                <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
+                    <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
+                        <img src="{{asset('assets/img/1776606605125.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
+                    </div>
+                    <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">رضا فتح زاده</h3>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس در فرانت  اند و مشاوره کسب و کار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -649,13 +639,10 @@
                 <!-- ===== عضو ۶ ===== -->
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_94958448503233.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_94958448503233.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">امیر رحمتی</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">فرانت کار حرفه ای و مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -674,13 +661,10 @@
                 </div>
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_93834999843844.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_93834999843844.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">ایلار خداقلی پور</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">فرانت کار حرفه ای و مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -699,13 +683,10 @@
                 </div>
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_94871137060987.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_94871137060987.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">مهدی بندلی</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">فرانت کار حرفه ای و مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس در فرانت  اند و مشاوره کسب و کار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -724,13 +705,10 @@
                 </div>
                  <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_94851280276271.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_94851280276271.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">سروین نصیری</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس طراح سایت تخصص در مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -750,13 +728,10 @@
                 
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_94987795467596.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_94987795467596.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">فائزه علی عسگری</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">فرانت کار حرفه ای و مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -775,13 +750,10 @@
                 </div>
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_94928007452216.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_94928007452216.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">سبحان علیزاده</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">فرانت کار حرفه ای و مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس در فرانت  اند و مشاوره کسب و کار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -800,13 +772,10 @@
                 </div>
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/sc_95009169277466.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/sc_95009169277466.jpg')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">حسین ابیاری</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">فرانت کار حرفه ای و مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس فول استک و مشاوره کسب وکار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -827,13 +796,10 @@
                 <!-- ===== عضو ۷ ===== -->
                 <div class="team-card group bg-gradient-to-b from-[#1a1a1a] to-[#0d0d0d] rounded-xl md:rounded-2xl p-4 md:p-6 text-center hover:scale-[1.02] md:hover:scale-105 transition-all duration-500 hover:shadow-[0_20px_60px_rgba(4,195,127,0.15)] border border-white/5 hover:border-[#04c37f]/30">
                     <div class="relative w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28 mx-auto rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.3)]">
-                        <img src="{{asset('assets/img/najafi.webp')}}" alt="عضو تیم" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500 group-hover:scale-110">
+                        <img src="{{asset('assets/img/najafi.webp')}}" alt="عضو تیم" class="w-full h-full object-cover  transition-all duration-500 group-hover:scale-110">
                     </div>
                     <h3 class="text-white text-sm sm:text-base md:text-lg font-bold mt-3 md:mt-4 group-hover:text-[#04c37f] transition-colors duration-300">معصومه نجفی</h3>
-                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس طراح سایت تخصص در مشاوره کسب و کار</span>
-                    <p class="text-gray-400 text-xs sm:text-sm mt-2 md:mt-3 leading-relaxed px-1">
-                        متخصص در سئو، بازاریابی محتوا و شبکه‌های اجتماعی.
-                    </p>
+                    <span class="text-[#04c37f] text-xs sm:text-sm font-semibold block mt-1">برنامه نویس در فرانت  اند و مشاوره کسب و کار</span>
                     <div class="w-8 md:w-12 h-0.5 bg-[#04c37f]/30 mx-auto my-3 md:my-4 group-hover:w-12 md:group-hover:w-20 transition-all duration-500"></div>
                     <div class="flex justify-center items-center gap-1.5 sm:gap-2 flex-wrap">
                         <a href="#" class="w-7 h-7 sm:w-8 sm:h-8 bg-[#222] rounded-full flex items-center justify-center hover:bg-[#04c37f] transition-all duration-300 hover:scale-110 hover:-translate-y-1">
@@ -918,7 +884,7 @@
                             <!-- عکس -->
                             <div class="flex-shrink-0">
                                 <div class="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.2)]">
-                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover  transition-all duration-500">
                                 </div>
                             </div>
                             
@@ -950,7 +916,7 @@
                         <div class="flex flex-col items-center text-center gap-4">
                             <div class="flex-shrink-0">
                                 <div class="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.2)]">
-                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover  transition-all duration-500">
                                 </div>
                             </div>
                             <div class="flex-1">
@@ -976,7 +942,7 @@
                         <div class="flex flex-col items-center text-center gap-4">
                             <div class="flex-shrink-0">
                                 <div class="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.2)]">
-                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover  transition-all duration-500">
                                 </div>
                             </div>
                             <div class="flex-1">
@@ -1002,7 +968,7 @@
                         <div class="flex flex-col items-center text-center gap-4">
                             <div class="flex-shrink-0">
                                 <div class="w-20 h-20 md:w-24 md:h-24 rounded-full overflow-hidden border-4 border-[#04c37f]/30 group-hover:border-[#04c37f] transition-all duration-500 group-hover:shadow-[0_0_30px_rgba(4,195,127,0.2)]">
-                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                                    <img src="{{asset('assets/img/4 (3).png')}}" alt="نظر دهنده" class="w-full h-full object-cover  transition-all duration-500">
                                 </div>
                             </div>
                             <div class="flex-1">
